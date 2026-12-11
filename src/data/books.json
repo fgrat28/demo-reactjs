@@ -1,0 +1,61 @@
+[
+    {
+        "id": 1,
+        "title": "The Great Gatsby",
+        "thumbnail": "https://images-na.ssl-images-amazon.com/images/I/81af+MCATTL.jpg",
+        "author": "F. Scott Fitzgerald",
+        "year": 1925,
+        "genre": "Fiction",
+        "description": "A novel set in the Jazz Age that explores themes of wealth, love, and the American Dream.",
+        "price": 10.99,
+        "stock": 5
+    },
+
+    {
+        "id": 2,
+        "thumbnail": "https://images-na.ssl-images-amazon.com/images/I/81OthjkJBuL.jpg",
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "year": 1960,
+        "genre": "Fiction",
+        "description": "A gripping tale of racial injustice and childhood innocence in the American South.",
+        "price": 12.99,
+        "stock": 8
+    },
+    
+    {
+        "id": 3,
+        "thumbnail": "https://images-na.ssl-images-amazon.com/images/I/71kxa1-0mfL.jpg",
+        "title": "1984",
+        "author": "George Orwell",
+        "year": 1949,
+        "genre": "Dystopian",
+        "description": "A chilling depiction of a totalitarian regime and the dangers of surveillance and censorship.",
+        "price": 9.99,
+        "stock": 10
+    },
+
+    {
+        "id": 4,
+        "thumbnail": "https://images-na.ssl-images-amazon.com/images/I/81OthjkJBuL.jpg",
+        "title": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "year": 1813,
+        "genre": "Romance",
+        "description": "A classic novel that explores themes of love, social class, and personal growth.",
+        "price": 11.99,
+        "stock": 7
+    },
+    
+    {
+        "id": 5,
+        "thumbnail": "https://images-na.ssl-images-amazon.com/images/I/81OthjkJBuL.jpg",
+        "title": "The Catcher in the Rye",
+        "author": "J.D. Salinger",
+        "year": 1951,
+        "genre": "Fiction",
+        "description": "A story about teenage rebellion and the challenges of growing up.",
+        "price": 10.49,
+        "stock": 6
+    }
+]
