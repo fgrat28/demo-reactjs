@@ -1,0 +1,9 @@
+.main-products {
+  margin-top: 20px;
+}
+
+.product-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
